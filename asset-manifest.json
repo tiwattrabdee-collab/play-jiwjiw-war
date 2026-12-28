@@ -1,5 +1,5 @@
 {
- "build": "0.9.5-9a3c5717",
+ "build": "0.9.6-a9136b5b",
  "files": [
   {
    "path": "app/bundler-D_81M8LJ.js",
@@ -7,19 +7,19 @@
    "sha256": "d7d6d433a9485ec64215f6ab907e6e91c5d63527eb7423f5da2134b714c21366"
   },
   {
-   "path": "app/controller-BRhYh02E.css",
-   "bytes": 11522,
-   "sha256": "78e2f20e83dbce6eac2e016086607e6cd58cae5e4f6fde041487ca08426bd81e"
+   "path": "app/controller-CKdLDyDX.css",
+   "bytes": 11846,
+   "sha256": "325a6a1e89efb5d0d1bd219220bccc903fd1d1c7400fda386383b5084385adc7"
   },
   {
-   "path": "app/controller-CkvLawFR.js",
-   "bytes": 7081,
-   "sha256": "ec69e75e13e6127467f74b8e51184f04c685f04535c649d05e6323ff58132f3a"
+   "path": "app/controller-sSDZF8Gw.js",
+   "bytes": 7312,
+   "sha256": "ad205119537f43364aad1b40210ad31cb0485a8dba8a94211453f4909a07f5da"
   },
   {
-   "path": "app/index-Bq90Zb_9.js",
-   "bytes": 994977,
-   "sha256": "102cb287ebff11756b586c7a7178d587e103a630c42a6d3d3a965172023dbbb5"
+   "path": "app/index-mkHds5Sv.js",
+   "bytes": 995991,
+   "sha256": "6b40addb9415bad1b7e197766d31fcb205ccbcf0c6377f18e58a9524d4380de0"
   },
   {
    "path": "app/index-pKiYl_bw.css",
@@ -32,19 +32,19 @@
    "sha256": "b971bcb1152d29c7297df93514c7cc66e8daa010c1c2088d85d0fd3e70ef944e"
   },
   {
-   "path": "app/rooms-DNeSkiT6.js",
-   "bytes": 9938,
-   "sha256": "5e52fe3c266c87e48f5837b7d210eaa8b563297379b1d4ff8d4744497609ffc4"
-  },
-  {
-   "path": "app/strings-B3ax_DK4.js",
-   "bytes": 191365,
-   "sha256": "a12e9321e5eab389aa3d34a793cb37ae3737a63886196203d6bc7cc99c065c82"
+   "path": "app/rooms-DBrIiW5A.js",
+   "bytes": 10340,
+   "sha256": "a286048f33b42d0f3eae53453d6cb232b3cee0fcb153f3bf836bad2cc60a0db9"
   },
   {
    "path": "app/strings-BA-VwnAk.css",
    "bytes": 356,
    "sha256": "2eca2408a8bad4ac1af3470577a05f989e491074aaba2ff65cbd58041a86029e"
+  },
+  {
+   "path": "app/strings-CCLVU7OC.js",
+   "bytes": 193105,
+   "sha256": "d81cb74204c2d98ef240db6bf69286d3470804622e32e421729c8ddab3bbe88d"
   },
   {
    "path": "assets/anchor.lod1.jwm",
@@ -1699,7 +1699,7 @@
   {
    "path": "controller.html",
    "bytes": 860,
-   "sha256": "6208aa501773828844c26a204c60dec88c3f90ef85f9d44a3d8504911dcbbd21"
+   "sha256": "21db806292e9b0f51891a6cadc7f5bdf6cbad29ad03f6bffbbfb73bcad5bc6a9"
   },
   {
    "path": "img/face-gobu.webp",
@@ -1849,7 +1849,7 @@
   {
    "path": "index.html",
    "bytes": 945,
-   "sha256": "c424ec5f764659a431214b79de7fb3c2c7f1ac59c4f127cf886f45832a3290a8"
+   "sha256": "f70fae5e1fcd01a4d60ec4fe3ab982a7b73449b322097103f98cb23374d8b69b"
   }
  ]
 }
