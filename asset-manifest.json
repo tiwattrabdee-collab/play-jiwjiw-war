@@ -1,5 +1,5 @@
 {
- "build": "0.9.4-095e5454",
+ "build": "0.9.5-9a3c5717",
  "files": [
   {
    "path": "app/bundler-D_81M8LJ.js",
@@ -7,19 +7,19 @@
    "sha256": "d7d6d433a9485ec64215f6ab907e6e91c5d63527eb7423f5da2134b714c21366"
   },
   {
-   "path": "app/controller-Ccg8ceHE.css",
-   "bytes": 10879,
-   "sha256": "5e955f7a1cf4bd90c9d9ff9b1ea5e335b949646e3e0c070cac07593cc6523646"
+   "path": "app/controller-BRhYh02E.css",
+   "bytes": 11522,
+   "sha256": "78e2f20e83dbce6eac2e016086607e6cd58cae5e4f6fde041487ca08426bd81e"
   },
   {
-   "path": "app/controller-DuY2WnQw.js",
+   "path": "app/controller-CkvLawFR.js",
    "bytes": 7081,
    "sha256": "ec69e75e13e6127467f74b8e51184f04c685f04535c649d05e6323ff58132f3a"
   },
   {
-   "path": "app/index-B97IcdAe.js",
+   "path": "app/index-Bq90Zb_9.js",
    "bytes": 994977,
-   "sha256": "d70810495754aa2dd1f03f60a91b4867f6d1887bb0c2ee8b212e21d9a3bad7a7"
+   "sha256": "102cb287ebff11756b586c7a7178d587e103a630c42a6d3d3a965172023dbbb5"
   },
   {
    "path": "app/index-pKiYl_bw.css",
@@ -1699,7 +1699,7 @@
   {
    "path": "controller.html",
    "bytes": 860,
-   "sha256": "a816884f8be80dd075d5e69468add7e0c301a08b3bc4332617a2c1b8f767e660"
+   "sha256": "6208aa501773828844c26a204c60dec88c3f90ef85f9d44a3d8504911dcbbd21"
   },
   {
    "path": "img/face-gobu.webp",
@@ -1849,7 +1849,7 @@
   {
    "path": "index.html",
    "bytes": 945,
-   "sha256": "3f8ac332e989ed0e34667fd964bf1d42695eb57b200622071cf3aca5f6a147cd"
+   "sha256": "c424ec5f764659a431214b79de7fb3c2c7f1ac59c4f127cf886f45832a3290a8"
   }
  ]
 }
