@@ -1,5 +1,5 @@
 {
- "build": "0.9.3-2b2c4098",
+ "build": "0.9.4-095e5454",
  "files": [
   {
    "path": "app/bundler-D_81M8LJ.js",
@@ -7,39 +7,44 @@
    "sha256": "d7d6d433a9485ec64215f6ab907e6e91c5d63527eb7423f5da2134b714c21366"
   },
   {
-   "path": "app/controller-BFwrQeq8.js",
-   "bytes": 7081,
-   "sha256": "776222ea4d7ab9a8cebbca8a4f300db25d0779bd356b35bdfb8b69238a3b6811"
-  },
-  {
    "path": "app/controller-Ccg8ceHE.css",
    "bytes": 10879,
    "sha256": "5e955f7a1cf4bd90c9d9ff9b1ea5e335b949646e3e0c070cac07593cc6523646"
   },
   {
-   "path": "app/index-C0bildOy.css",
-   "bytes": 24366,
-   "sha256": "aa2568492cfff8f3e916951c4e7bff8df26603cd7a2d4a067bfac08b41c95262"
+   "path": "app/controller-DuY2WnQw.js",
+   "bytes": 7081,
+   "sha256": "ec69e75e13e6127467f74b8e51184f04c685f04535c649d05e6323ff58132f3a"
   },
   {
-   "path": "app/index-DK0MrxUt.js",
-   "bytes": 992686,
-   "sha256": "0584b1c0b6b24d6a3b28e6c02a6288ebcd337c46bc5d0d822dc94badf99e295c"
+   "path": "app/index-B97IcdAe.js",
+   "bytes": 994977,
+   "sha256": "d70810495754aa2dd1f03f60a91b4867f6d1887bb0c2ee8b212e21d9a3bad7a7"
   },
   {
-   "path": "app/progress-CprNeJN1.js",
-   "bytes": 31076,
-   "sha256": "09401899326cc8dccb447b6542834f30371134888a2b3d28ebc68683adac7f36"
+   "path": "app/index-pKiYl_bw.css",
+   "bytes": 24407,
+   "sha256": "1939b0fc224f82294cac295a9e29bccf92cf01aa300ef63458fc471bd726d11c"
   },
   {
-   "path": "app/rooms-SPKArFMU.js",
-   "bytes": 9924,
-   "sha256": "824c09d467b70a2a7768270ccbf5d612aaa4dc1da2b94b311adc6c106c3e84f8"
+   "path": "app/progress-sOYZWHCY.js",
+   "bytes": 38337,
+   "sha256": "b971bcb1152d29c7297df93514c7cc66e8daa010c1c2088d85d0fd3e70ef944e"
   },
   {
-   "path": "app/strings-G2gz1vHC.js",
-   "bytes": 182819,
-   "sha256": "a562ac90145fab35b90fcb25d3d835577457a1ac5370abc0e9d6353eeb5c9522"
+   "path": "app/rooms-DNeSkiT6.js",
+   "bytes": 9938,
+   "sha256": "5e52fe3c266c87e48f5837b7d210eaa8b563297379b1d4ff8d4744497609ffc4"
+  },
+  {
+   "path": "app/strings-B3ax_DK4.js",
+   "bytes": 191365,
+   "sha256": "a12e9321e5eab389aa3d34a793cb37ae3737a63886196203d6bc7cc99c065c82"
+  },
+  {
+   "path": "app/strings-BA-VwnAk.css",
+   "bytes": 356,
+   "sha256": "2eca2408a8bad4ac1af3470577a05f989e491074aaba2ff65cbd58041a86029e"
   },
   {
    "path": "assets/anchor.lod1.jwm",
@@ -1693,8 +1698,8 @@
   },
   {
    "path": "controller.html",
-   "bytes": 788,
-   "sha256": "e9335115c645bc278aa24ae27eb0428e1bc43bfa2427153aa577a5a2bfba23f7"
+   "bytes": 860,
+   "sha256": "a816884f8be80dd075d5e69468add7e0c301a08b3bc4332617a2c1b8f767e660"
   },
   {
    "path": "img/face-gobu.webp",
@@ -1843,8 +1848,8 @@
   },
   {
    "path": "index.html",
-   "bytes": 873,
-   "sha256": "9e954e599fdbfb423cdd953465671d0d8385c607ce6bbffd120cb16c3aee77be"
+   "bytes": 945,
+   "sha256": "3f8ac332e989ed0e34667fd964bf1d42695eb57b200622071cf3aca5f6a147cd"
   }
  ]
 }

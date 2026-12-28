@@ -1,0 +1,1 @@
+*,:before,:after{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}input,textarea{-webkit-user-select:text;user-select:text}#c,.pad,.pad *,.hud{touch-action:none}.pad .btns *,.pad .stick *{pointer-events:none}.pad .btns button{pointer-events:auto}
