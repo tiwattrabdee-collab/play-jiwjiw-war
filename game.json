@@ -1,0 +1,37 @@
+{
+ "id": "jiwjiw-war",
+ "title": "JIWJIW WAR",
+ "version": "0.9.1",
+ "build": "0.9.1-2e228cd9",
+ "description": {
+  "th": "เกมวิ่งยิงสุดป่วนของแก๊งจิ๋วจิ๋ว 13 ด่าน เล่นคนเดียวหรือช่วยกันสูงสุด 4 คน",
+  "en": "A silly run-and-gun with the JIWJIW gang: 13 missions, solo or up to 4 friends"
+ },
+ "entry": "index.html",
+ "controller": "controller.html",
+ "players": {
+  "min": 1,
+  "max": 4
+ },
+ "modes": [
+  "solo",
+  "shared-screen",
+  "own-screens"
+ ],
+ "input": [
+  "keyboard",
+  "gamepad",
+  "touch",
+  "phone-controller"
+ ],
+ "orientation": "landscape",
+ "languages": 30,
+ "cover": "img/m01.webp",
+ "logo": "img/logo-full.webp",
+ "needsServer": {
+  "solo": false,
+  "rooms": "WebSocket at ./ws, or set window.JIWJIW_SERVER"
+ },
+ "violence": "cartoon, no blood",
+ "bytes": 58108781
+}
