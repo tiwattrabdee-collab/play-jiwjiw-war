@@ -1,3 +1,3 @@
-// Room server address, for example 'wss://rooms.example/ws'. Without one this page is solo only and hides "play together".
-window.JIWJIW_SERVER='';
-if(!window.JIWJIW_SERVER){const s=document.createElement('style');s.textContent='.tog{display:none!important}';document.head.append(s)}
+// This copy lives on a static host: rooms run in the page of whoever opens them and phones connect straight to it (WebRTC).
+// To use a real room server instead: window.JIWJIW_SERVER='wss://rooms.example/ws'
+window.JIWJIW_SERVER='';window.JIWJIW_P2P=true;

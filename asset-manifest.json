@@ -1,30 +1,45 @@
 {
- "build": "0.9.1-2e228cd9",
+ "build": "0.9.2-3222224d",
  "files": [
   {
-   "path": "app/controller-6ZAJKeaT.css",
-   "bytes": 10788,
-   "sha256": "29b97ad452b53b695875a66414681ff9efc8806e807b960838e0d1bc6c4f1ede"
+   "path": "app/bundler-D_81M8LJ.js",
+   "bytes": 87303,
+   "sha256": "d7d6d433a9485ec64215f6ab907e6e91c5d63527eb7423f5da2134b714c21366"
   },
   {
-   "path": "app/controller-rzUF_I3l.js",
-   "bytes": 7023,
-   "sha256": "b509ae268a9ef9b49224fb743d886b3202f51ffb2e8c1f1cb74d2e84ba9f6c9d"
+   "path": "app/controller-BeFmc7WR.js",
+   "bytes": 7033,
+   "sha256": "7496b903e445591f5ec4613835940016f1b75c65e9af170746a32a026c1bf565"
   },
   {
-   "path": "app/index-DUqfV20C.js",
-   "bytes": 1019680,
-   "sha256": "e61d0c2cfee64526631b9e9560008a00b9205a661aafcfe8749d7376d6b1a6ab"
+   "path": "app/controller-bq1J8VXV.css",
+   "bytes": 10810,
+   "sha256": "1fc2b2b37727813a2ddd567310df2ae9ab30a362c1606303956ab6b014409085"
   },
   {
-   "path": "app/index-uPH8NRP4.css",
-   "bytes": 22649,
-   "sha256": "e93d735607d3567446e08b0899a59ccf33d3e6b25a2abe1f68c517db23519e7c"
+   "path": "app/index-24tTuBH2.js",
+   "bytes": 990124,
+   "sha256": "f60ebbf41fa3a540248d2ad4971b4afcd024df7e8b2ee92cfc0f24186292c98b"
   },
   {
-   "path": "app/strings-DCA3nOoE.js",
-   "bytes": 173796,
-   "sha256": "d64c9d368d39fd28e314fa3d130f901ff4d83d133eba0c678df969924c624807"
+   "path": "app/index-DM-e4qo5.css",
+   "bytes": 24297,
+   "sha256": "6df0ea1e5b866afb0673964285c2cfcbde10439d3f89ac5f15a5c7496481aced"
+  },
+  {
+   "path": "app/progress-CprNeJN1.js",
+   "bytes": 31076,
+   "sha256": "09401899326cc8dccb447b6542834f30371134888a2b3d28ebc68683adac7f36"
+  },
+  {
+   "path": "app/rooms-BMu68x5f.js",
+   "bytes": 9803,
+   "sha256": "bdddbe22786cf6d4be18962a529d1fa21cec6912147335287e2b264da555ddc9"
+  },
+  {
+   "path": "app/strings-D4_2oSwv.js",
+   "bytes": 180838,
+   "sha256": "c751da3f13f2b67d039508d4fd8a7dcc12fbcb5e266c4a126b3a75b64778bb10"
   },
   {
    "path": "assets/anchor.lod1.jwm",
@@ -1028,23 +1043,23 @@
   },
   {
    "path": "assets/gobu.lod1.jwm",
-   "bytes": 1203181,
-   "sha256": "12952f68ff0fa0db931ac7b381a3f9384c56d8b055b9a8458b94c1c7ae6ef831"
+   "bytes": 1199094,
+   "sha256": "8a44c5f144b24a8675b18f5490c1922da6cd203e72d8271ffa19cac75f633ce6"
   },
   {
    "path": "assets/gobu.lod2.jwm",
-   "bytes": 445166,
-   "sha256": "ae457e215a0c42459c07185e61786d2cf610271ee12cbae503e12229600ae4f8"
+   "bytes": 441291,
+   "sha256": "2961afa8657b27335358cbaa178fd0baba74d123521217f4136a1d60465b531d"
   },
   {
    "path": "assets/gon.lod1.jwm",
-   "bytes": 1000306,
-   "sha256": "cb66d3b795ed620ef3b72d295e2d21db397542c484a0bb41d76684d7697a9de3"
+   "bytes": 992034,
+   "sha256": "ec6eb7d0ae94bf772a21c48084ff4f9213bd4b067d04d234d9c9d70eae31b7c9"
   },
   {
    "path": "assets/gon.lod2.jwm",
-   "bytes": 349369,
-   "sha256": "e31ccaf65a55f05d18aa5ef05243d5676041fed9a48155924e001e55753be61a"
+   "bytes": 341120,
+   "sha256": "ad212d01cbb1add84636744381c0793445e495265ead8568655b0f387233f1a1"
   },
   {
    "path": "assets/great.lod1.jwm",
@@ -1088,23 +1103,23 @@
   },
   {
    "path": "assets/khai.lod1.jwm",
-   "bytes": 1199735,
-   "sha256": "9021b7dec517f14fa4b582e69dc54a8636631bc83d8d4c998b95c8f45511cefa"
+   "bytes": 1194994,
+   "sha256": "b7919adea89006f1f76b8df0f6c5c64acc76fb6e085de26950f407fc7fd7a0fd"
   },
   {
    "path": "assets/khai.lod2.jwm",
-   "bytes": 468658,
-   "sha256": "118d0f04b293973704febf60f11774784083c18e6eb524a25cef2206f351b4b5"
+   "bytes": 463965,
+   "sha256": "6e2fa814c4e8b0b842c53639a3a691121a7d9b65f6ea5f144e6370ab23d3a8f3"
   },
   {
    "path": "assets/kido.lod1.jwm",
-   "bytes": 1069727,
-   "sha256": "1cd9b29832cdeb2757bc7b13bdaa492820e3152e174cebfe55116a37f27713c5"
+   "bytes": 1064720,
+   "sha256": "4685a200d9d3e6c9455c887b247b5172ba2617d03a488c55896f523ca70daa19"
   },
   {
    "path": "assets/kido.lod2.jwm",
-   "bytes": 372626,
-   "sha256": "c06738ac2d1d049709aa6498223b0e5c1bd7edefecab33ad5fbe8c1805be9549"
+   "bytes": 367615,
+   "sha256": "8c587d39c04a88aa9f066ddecd31de65d2866bbbf96a4b4534fa68aac30e1425"
   },
   {
    "path": "assets/knight.lod1.jwm",
@@ -1458,13 +1473,13 @@
   },
   {
    "path": "assets/pak.lod1.jwm",
-   "bytes": 976041,
-   "sha256": "46f33755c6e3fb9dfe70d136ac9a32e9d3562a15c10d381b747e44b1210f81e2"
+   "bytes": 972142,
+   "sha256": "dccbd46cdb110445234c286cfc45570f8a41dd148ebc9a18610ae04af8c35998"
   },
   {
    "path": "assets/pak.lod2.jwm",
-   "bytes": 355545,
-   "sha256": "56133af2ba996dfbf922274a3ae195a123cd663fdb5f13db8132fc2d7d147beb"
+   "bytes": 351839,
+   "sha256": "84addb26a3a58e1f142a3a4ebee74ac0fce9f7fd892a2f6245d129c7ea07e00d"
   },
   {
    "path": "assets/pengu.lod1.jwm",
@@ -1679,7 +1694,7 @@
   {
    "path": "controller.html",
    "bytes": 771,
-   "sha256": "80b0f579787e4a1e849d1614b5b44fa79f2c72fbe3ddc6c8b75d24c1a52461b4"
+   "sha256": "2d1c75bf4bc369c9193720bd270091cbcb3eb162286ecb4524240e0e711d1d76"
   },
   {
    "path": "img/face-gobu.webp",
@@ -1828,8 +1843,8 @@
   },
   {
    "path": "index.html",
-   "bytes": 596,
-   "sha256": "ad94d59edc1c25e53800d4e16fe6a8a1d53a517f29c3f95fc3e5a9848ebbb1cb"
+   "bytes": 856,
+   "sha256": "8d41184d9a9a832ee48bb66737f76df11ec9f834909cc052023ae49f204dea5c"
   }
  ]
 }
