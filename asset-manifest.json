@@ -1,5 +1,5 @@
 {
- "build": "0.19.0-1925a31d",
+ "build": "0.20.0-5e40d163",
  "files": [
   {
    "path": "app/bundler-D_81M8LJ.js",
@@ -7,19 +7,19 @@
    "sha256": "d7d6d433a9485ec64215f6ab907e6e91c5d63527eb7423f5da2134b714c21366"
   },
   {
+   "path": "app/controller-17ZT__ob.js",
+   "bytes": 8562,
+   "sha256": "11948ac5959826927a53f4fb392fd6b3571e17c9dadeebf168780e454acf812c"
+  },
+  {
    "path": "app/controller-CXVTTycH.css",
    "bytes": 32744,
    "sha256": "32e9e0031c9c65c26497d4a332ce23db426459d02462bf77d5474e38c1740cac"
   },
   {
-   "path": "app/controller-CsOEMV4H.js",
-   "bytes": 8562,
-   "sha256": "b601f87571c7f41bb715ff77b37e9dc7a4e3e4cf87948fef93608b8cd161f7e2"
-  },
-  {
-   "path": "app/index-DEFKy9z5.js",
-   "bytes": 1216935,
-   "sha256": "4ce535642dcaafaffc74a1f6fb6297f56f15c1963cfdc8d42c2118fc82905e5a"
+   "path": "app/index-BG1hBCd6.js",
+   "bytes": 1287883,
+   "sha256": "b7b98dfb9c21d4687357790a1f306c3681a2c210ab74996f90888ee9eb37cb5c"
   },
   {
    "path": "app/index-trGEWCPg.css",
@@ -27,14 +27,14 @@
    "sha256": "4a3cfc46fa2668c1cda0ae150371c27e9e1c0994fa88772753748fbd45afde68"
   },
   {
-   "path": "app/progress-CBsTs1dG.js",
-   "bytes": 110952,
-   "sha256": "26b487b57d7c4e42de9fafd6c52f9430c2ee18416b2190e1d32bed074455c9c4"
+   "path": "app/progress-DfekeXpa.js",
+   "bytes": 117824,
+   "sha256": "8cbeb1faac0d122bb9a1a2ea737d88b670b0326e5d8f39849a69c14013483c69"
   },
   {
-   "path": "app/rooms-BX8FwG0l.js",
+   "path": "app/rooms-B-_ulpCR.js",
    "bytes": 10712,
-   "sha256": "93ea6358d03447609d606b1d77534643c0157451ad3b66f57dcbf93bbf12eb8d"
+   "sha256": "ab2971c55d729e0e710fdcf89e359d17bcc4156abde6587091d16132b0c1d7af"
   },
   {
    "path": "app/strings-BA-VwnAk.css",
@@ -42,9 +42,9 @@
    "sha256": "2eca2408a8bad4ac1af3470577a05f989e491074aaba2ff65cbd58041a86029e"
   },
   {
-   "path": "app/strings-DumDPdYx.js",
-   "bytes": 273385,
-   "sha256": "608336c2a50e0e4326d9f51e2e41f11b1d03421f1dda1c530521867c592832fd"
+   "path": "app/strings-BfFuF2VC.js",
+   "bytes": 274300,
+   "sha256": "0a4c93b1588175ced9217ed8ee734542c57a07fd30cf363b2f8a1278bcc0024f"
   },
   {
    "path": "assets/anchor.lod1.jwm",
@@ -227,6 +227,26 @@
    "sha256": "ff86eaaa24174fb2718008667d6c4d847afc0af3a2eda877dd273e4ede9eff7b"
   },
   {
+   "path": "assets/b_cube.lod1.jwm",
+   "bytes": 11637,
+   "sha256": "6e91572cf3aecf612b0bdebeddf909bb2bdd45b46234d423a2656c3378fa4657"
+  },
+  {
+   "path": "assets/b_cube.lod2.jwm",
+   "bytes": 8755,
+   "sha256": "fb6e4e8f2a44f07d98017c051d02529b5b37e98df5f32624c7c62b5b6c5c3c6c"
+  },
+  {
+   "path": "assets/b_dart.lod1.jwm",
+   "bytes": 12436,
+   "sha256": "b015fe37ed6491a68889a818c4b1038231e0f0cd218802e71603fe5fa8a4916c"
+  },
+  {
+   "path": "assets/b_dart.lod2.jwm",
+   "bytes": 6569,
+   "sha256": "ce2eec15fd004067b4fe3619d542da3cf92441ec827ef6cf58280cee677584fe"
+  },
+  {
    "path": "assets/b_dino.lod1.jwm",
    "bytes": 25135,
    "sha256": "729d7df5490430b23c3793221f25794891f8acd079a369f5e2c84161cf724a96"
@@ -287,6 +307,26 @@
    "sha256": "a4a5546d3a0a803a1ae9229d0bf66fadb7b92fe90fdef6d3d8ef0bda4fcf9995"
   },
   {
+   "path": "assets/b_fang.lod1.jwm",
+   "bytes": 14230,
+   "sha256": "ee20cbbdcc3af4d119c8b08ae3e9fb3a9154220e6034e51c4f56211ae53451b1"
+  },
+  {
+   "path": "assets/b_fang.lod2.jwm",
+   "bytes": 7176,
+   "sha256": "af1b5c823b4c7df41c384e4cec3e48a5b86c29a90ffb4aef8ba03999720194b7"
+  },
+  {
+   "path": "assets/b_fireb.lod1.jwm",
+   "bytes": 27794,
+   "sha256": "3a761885226dc4373ce416a5d3c3b4ed4d51972b89607ad616fbb7a2fa14b159"
+  },
+  {
+   "path": "assets/b_fireb.lod2.jwm",
+   "bytes": 13668,
+   "sha256": "4909e2245cb9b2b4dd7b605529cb527320b9d998c7cd275e1474b7999f36b2a2"
+  },
+  {
    "path": "assets/b_fishy.lod1.jwm",
    "bytes": 19141,
    "sha256": "7703621eb12893c3346160c57dbd1ff1a71d69fd848a7076a918d6de292b2d64"
@@ -295,6 +335,16 @@
    "path": "assets/b_fishy.lod2.jwm",
    "bytes": 9251,
    "sha256": "6cdb3054b1d99961bc3bdcc8ee23f021d12018712a6e9e90b3efb9e759c45630"
+  },
+  {
+   "path": "assets/b_flask.lod1.jwm",
+   "bytes": 25302,
+   "sha256": "ce515bb893507ecf5927b24e2ab4caface9e705bf144d301c5e675d075f45c27"
+  },
+  {
+   "path": "assets/b_flask.lod2.jwm",
+   "bytes": 12693,
+   "sha256": "38639710467b09e1c3e645bf12b740f78c8ba4649ced5d9e61608a211fec5275"
   },
   {
    "path": "assets/b_gearlet.lod1.jwm",
@@ -367,6 +417,16 @@
    "sha256": "58091e0111f9c1054809c1d26be6e8b427028854ab087f52b5767e23b11ad078"
   },
   {
+   "path": "assets/b_icic.lod1.jwm",
+   "bytes": 15642,
+   "sha256": "640843edb5c98a0a9174c1ea8dc17582f92a718740baf4cc98a0c13656c217a4"
+  },
+  {
+   "path": "assets/b_icic.lod2.jwm",
+   "bytes": 7896,
+   "sha256": "29c283bdc40b01ae4586207d919c7c5917f06dc18d662f6e6cd0ff501b9ecdff"
+  },
+  {
    "path": "assets/b_ink.lod1.jwm",
    "bytes": 38627,
    "sha256": "fcc7032302424edf61f6c2953cb4b2422df8d9e92c7fce0d2b2bb8575845ffd8"
@@ -395,6 +455,16 @@
    "path": "assets/b_lavab.lod2.jwm",
    "bytes": 15063,
    "sha256": "43ab99e64d8c6f692d5acbf952c69cbd679681cc50487fed6b1fe0dfcff5d2c9"
+  },
+  {
+   "path": "assets/b_minim.lod1.jwm",
+   "bytes": 21992,
+   "sha256": "296975242b1e2442acc0e80947f217740636a2f59064f6d288fa91798aabf583"
+  },
+  {
+   "path": "assets/b_minim.lod2.jwm",
+   "bytes": 11029,
+   "sha256": "047ad157dc1efabdd40aa65186ef53daff2ff8fa1c76131192ec136220c1e7ca"
   },
   {
    "path": "assets/b_mud.lod1.jwm",
@@ -547,6 +617,16 @@
    "sha256": "82cde684f5f47456c7769dc6ccbd095427b5e810dd1ffdbc9e1cc08f8f784503"
   },
   {
+   "path": "assets/b_shld.lod1.jwm",
+   "bytes": 23077,
+   "sha256": "3b77cfd8f18e75e104e03145609621ca909f2cfe57e3a739793592128b674844"
+  },
+  {
+   "path": "assets/b_shld.lod2.jwm",
+   "bytes": 11994,
+   "sha256": "20161a8d9cd7125add61825d78164899fb8ca4f6decdc19742329179caa737eb"
+  },
+  {
    "path": "assets/b_shur.lod1.jwm",
    "bytes": 10146,
    "sha256": "3f00cdb9f8fa814d5ab633fe561815a5c795231c989a4264643eeee924c8580d"
@@ -625,6 +705,16 @@
    "path": "assets/b_stala.lod2.jwm",
    "bytes": 12237,
    "sha256": "df666d6f1ba788dec97bee872057089e1429d3d43d924fe8faff67614ed40a32"
+  },
+  {
+   "path": "assets/b_starb.lod1.jwm",
+   "bytes": 22024,
+   "sha256": "0aaedc58ba12ec5376abbe966e53d9c79bfbaccf6f9c4258961936af620a6feb"
+  },
+  {
+   "path": "assets/b_starb.lod2.jwm",
+   "bytes": 11955,
+   "sha256": "898ec2b3c71ce6319776087a02ac41472c7860c93eca867a467a9ed886cf700c"
   },
   {
    "path": "assets/b_tear.lod1.jwm",
@@ -767,6 +857,16 @@
    "sha256": "269b16fe556aecaaacb4599dbc95473cc927d4b0517b94025c2ae721ade5fe60"
   },
   {
+   "path": "assets/blok.lod1.jwm",
+   "bytes": 338258,
+   "sha256": "a0e79cdf53ff6d77a6a725cfba61a1948b0ffe4c6bf041d5fae47f42efec46d3"
+  },
+  {
+   "path": "assets/blok.lod2.jwm",
+   "bytes": 188790,
+   "sha256": "73172daed1169ab7f35f37db40edec98e3c3e2caa31e1568693d7e4b468e6beb"
+  },
+  {
    "path": "assets/boat.lod1.jwm",
    "bytes": 507711,
    "sha256": "07b31a94b968eac65162f31d3b898eb6ad281f26e164609c65628da9aeaee5e0"
@@ -897,6 +997,36 @@
    "sha256": "7262a705b0add23004286e5976cd1d017d685bd8430fe7c4da0439e9dff11074"
   },
   {
+   "path": "assets/comet.lod1.jwm",
+   "bytes": 496481,
+   "sha256": "2d1930bb90796095c59c318d9d65b6eb7cda9554ab8f704fd9fbe4cd4821af01"
+  },
+  {
+   "path": "assets/comet.lod2.jwm",
+   "bytes": 181561,
+   "sha256": "3678180f80bc4735f6b768c665bc6ddc1c6211c6e6af87b866a59e76fe614065"
+  },
+  {
+   "path": "assets/conda.lod1.jwm",
+   "bytes": 681642,
+   "sha256": "90dd26aeb057d77c777e015f5c26befdf533d9de28fc8d5e14f21d204b5bf512"
+  },
+  {
+   "path": "assets/conda.lod2.jwm",
+   "bytes": 259241,
+   "sha256": "7e02e787e8db2ca1c219169feaa54207506a095f28af832cb9ec2b30f8dc9bf7"
+  },
+  {
+   "path": "assets/count.lod1.jwm",
+   "bytes": 330068,
+   "sha256": "c03fefc4450a00a57510986baed50db1a61d7a7a6d72e296e8954dac5786a515"
+  },
+  {
+   "path": "assets/count.lod2.jwm",
+   "bytes": 127466,
+   "sha256": "f5d9440e0dd3be4b2b1ef10c2e341de380cd9d3523125e2eaa7dbbff19a4ee86"
+  },
+  {
    "path": "assets/crab.lod1.jwm",
    "bytes": 537289,
    "sha256": "1003857e056db943639d9e4cbf07a9c658fd1b1e2a7e4e33997ba703d2e04369"
@@ -927,6 +1057,16 @@
    "sha256": "26c0b66a851f0094dd9467089477dc5d9dec131904405bac32d35da584ddd669"
   },
   {
+   "path": "assets/croco.lod1.jwm",
+   "bytes": 555410,
+   "sha256": "6f6b2e88cc67f8465e9dedeb2148654508f90914fff901bfcb86e62403c79dff"
+  },
+  {
+   "path": "assets/croco.lod2.jwm",
+   "bytes": 209144,
+   "sha256": "7e7e14613e965a8b9a03e1dfb0568244194f5471b101473ed0ff7436a106921c"
+  },
+  {
    "path": "assets/cuckoo.lod1.jwm",
    "bytes": 515284,
    "sha256": "93b50f231f00e6941753e97e8b6fe1495fe85cde42bb00d740f7eedd8b6ba219"
@@ -937,6 +1077,16 @@
    "sha256": "e1c6840eaa3279e5abdd972272fa921ad76788626be5d26f7aa1c3cddad6ffb1"
   },
   {
+   "path": "assets/digger.lod1.jwm",
+   "bytes": 276408,
+   "sha256": "810f2f32d1c340af433ff8b66552864200a44261e973ba1abb5818125edd3543"
+  },
+  {
+   "path": "assets/digger.lod2.jwm",
+   "bytes": 134573,
+   "sha256": "b1168ef018419d7a48c83c3072a5fb1191e1faa893aaab44c56d0b53f50af0a0"
+  },
+  {
    "path": "assets/donut.lod1.jwm",
    "bytes": 477476,
    "sha256": "ba1f14f62babdca4a7a8c3967c35cf721c8f69cb52eb84fe6005cb55d7d85181"
@@ -945,6 +1095,16 @@
    "path": "assets/donut.lod2.jwm",
    "bytes": 177238,
    "sha256": "828c94ae5146a04286b721593d9a1d4760180cf91c0af2304a107152e2add946"
+  },
+  {
+   "path": "assets/dragn.lod1.jwm",
+   "bytes": 1058528,
+   "sha256": "9c4bc03c51c7c52a49a22e3c97a02fdf2d5c67bef2d7332ba759c07e2c85aeeb"
+  },
+  {
+   "path": "assets/dragn.lod2.jwm",
+   "bytes": 398270,
+   "sha256": "760a638e0c37a1bc7b8a55a898f79fbb02406d6d34f7c59f4ae077727d82dd83"
   },
   {
    "path": "assets/drake.lod1.jwm",
@@ -1777,6 +1937,186 @@
    "sha256": "d532f70ef1f5cf65720f43c3c5a8cce29b4d75a22aac1f535e25bc933466e4c4"
   },
   {
+   "path": "assets/f27a.lod1.jwm",
+   "bytes": 208121,
+   "sha256": "b420fe27930e1f39d0faca0fef0092c35686da9a170c2c44ee3ad192cbde0f37"
+  },
+  {
+   "path": "assets/f27a.lod2.jwm",
+   "bytes": 79596,
+   "sha256": "4fff0885236418d28451e1563bdea3fcfaff35453e2eaf59b45828d0899fdd46"
+  },
+  {
+   "path": "assets/f27b.lod1.jwm",
+   "bytes": 131676,
+   "sha256": "96fa3df035f0ea82002139b97694c48f7a0ec0a2b1bc515ffc7ac1e2c8511ebf"
+  },
+  {
+   "path": "assets/f27b.lod2.jwm",
+   "bytes": 49866,
+   "sha256": "1d02751eccd6f413f4fbfecae2cb53ba7215a03d728022b74dd12d461bdf53ef"
+  },
+  {
+   "path": "assets/f27c.lod1.jwm",
+   "bytes": 152731,
+   "sha256": "8176f19eb48d92e2f0471cd28de6555cb233e0e32310f865f7a7f9b1d706b7f0"
+  },
+  {
+   "path": "assets/f27c.lod2.jwm",
+   "bytes": 58935,
+   "sha256": "73aed944a938ae5b927a9b13f5170c34808480ca9828f65b8a57e58566118016"
+  },
+  {
+   "path": "assets/f28a.lod1.jwm",
+   "bytes": 215869,
+   "sha256": "4d351896f8520ed4d84f3ba4f87e9a3ec8292f1b25b4a6c272749cccdad02365"
+  },
+  {
+   "path": "assets/f28a.lod2.jwm",
+   "bytes": 82076,
+   "sha256": "4b1921c60803ec1fdd707d610d46f0fd43e31aa1643dd8dc747a3c99bfd3dcf7"
+  },
+  {
+   "path": "assets/f28b.lod1.jwm",
+   "bytes": 132248,
+   "sha256": "ce2f2af8a1cb132811b20dd5f375c4c1deec4f9d36f876cd9fcce00964edf38c"
+  },
+  {
+   "path": "assets/f28b.lod2.jwm",
+   "bytes": 49435,
+   "sha256": "ec1fdfe45efe04d4975986655166107ceb091fd329227b98cd492679ac4eee67"
+  },
+  {
+   "path": "assets/f28c.lod1.jwm",
+   "bytes": 232702,
+   "sha256": "f8f7d56234d0550c0541efef720c4627c86e1eacbd954300ba812af2bde965a1"
+  },
+  {
+   "path": "assets/f28c.lod2.jwm",
+   "bytes": 89695,
+   "sha256": "e73096b82549003970ad818ebd84d3246f680447ae294368e82f12de68ad40bf"
+  },
+  {
+   "path": "assets/f29a.lod1.jwm",
+   "bytes": 204846,
+   "sha256": "a520edfe0e7ac30711a71e02ef734b7bfd020de056d1c89ae3906616e298c381"
+  },
+  {
+   "path": "assets/f29a.lod2.jwm",
+   "bytes": 77221,
+   "sha256": "790080ee468f96323c4e61ccef4959d8c3b5734a0dab34540dcefa1de1736a4c"
+  },
+  {
+   "path": "assets/f29b.lod1.jwm",
+   "bytes": 115432,
+   "sha256": "bd8981b2d1338e3ec1919659c72bc31951d6eaab9922d06f09313fc0301a4f04"
+  },
+  {
+   "path": "assets/f29b.lod2.jwm",
+   "bytes": 43753,
+   "sha256": "3c03df9258db5f3765509eadd55adae10b3e63589e7c43d58633f2b9275b904f"
+  },
+  {
+   "path": "assets/f29c.lod1.jwm",
+   "bytes": 126459,
+   "sha256": "dea57d4a241ed491335840e979872a0770f20d4a6d88db5036e933417e5f9175"
+  },
+  {
+   "path": "assets/f29c.lod2.jwm",
+   "bytes": 52367,
+   "sha256": "7db150843dcc673a7556d29e073fbb517f19c990c752cc4f9b4ac13a0d3f88cc"
+  },
+  {
+   "path": "assets/f30a.lod1.jwm",
+   "bytes": 130201,
+   "sha256": "8958cd65072b87c2348f1f7a27c24d1d273ad9680aecc6ee2a3594e8a541417d"
+  },
+  {
+   "path": "assets/f30a.lod2.jwm",
+   "bytes": 59212,
+   "sha256": "9b2cee9d0b17e5cf6266c362a8f2bef3f1411fe22a75298642ea713cfb726e6a"
+  },
+  {
+   "path": "assets/f30b.lod1.jwm",
+   "bytes": 74674,
+   "sha256": "f47daf8b816fd241eaa44cd4249f3364f4268eab4934de85eba4edde0974f440"
+  },
+  {
+   "path": "assets/f30b.lod2.jwm",
+   "bytes": 35684,
+   "sha256": "2e921dcb16c6126c99e0d1ef38c98047983c29961da6ba5d2b4ebfab1772865e"
+  },
+  {
+   "path": "assets/f30c.lod1.jwm",
+   "bytes": 90406,
+   "sha256": "e238266a8cf0062b1c6668c911bbc08db00f7e8d7f569bfa1469a232533f2739"
+  },
+  {
+   "path": "assets/f30c.lod2.jwm",
+   "bytes": 43267,
+   "sha256": "cf98836e1f1e56db40887c8bba39c8955371aa17661dd2cef5e624f894f21aab"
+  },
+  {
+   "path": "assets/f31a.lod1.jwm",
+   "bytes": 238061,
+   "sha256": "086370d82ae583068d9c340423ca55fcda6cf288fc0f4c8d43d5828170866910"
+  },
+  {
+   "path": "assets/f31a.lod2.jwm",
+   "bytes": 90793,
+   "sha256": "683e0a08e9d61b628288445c7784e16c0ed7dca6b114c05d6b9370ed763a1c5b"
+  },
+  {
+   "path": "assets/f31b.lod1.jwm",
+   "bytes": 129488,
+   "sha256": "daad92ac142470b24761cd8101460b0ff7ed21e5ee93bba256587b8e3ef80381"
+  },
+  {
+   "path": "assets/f31b.lod2.jwm",
+   "bytes": 48519,
+   "sha256": "818ea0781bd976b899199dc1e4542c086baa96c241c92124145e59a21749e274"
+  },
+  {
+   "path": "assets/f31c.lod1.jwm",
+   "bytes": 147018,
+   "sha256": "24a46e95c64daa21367b1d1e08e9657545b62c76f1be20623ecb358c58788528"
+  },
+  {
+   "path": "assets/f31c.lod2.jwm",
+   "bytes": 54440,
+   "sha256": "d49048d9e3eefed2a60b6911aff60d627879f3ffddce9a628a8ee3306eca5833"
+  },
+  {
+   "path": "assets/f32a.lod1.jwm",
+   "bytes": 245920,
+   "sha256": "94331fd1839b584e84b378d84d7825c43a6ed6488d33eed7826a76d15ec5b9ce"
+  },
+  {
+   "path": "assets/f32a.lod2.jwm",
+   "bytes": 90553,
+   "sha256": "4a85f0a09f66c775e690fbd1aebe443bd903ddaf82dd0cf7e55f56bae31deaf6"
+  },
+  {
+   "path": "assets/f32b.lod1.jwm",
+   "bytes": 115347,
+   "sha256": "6641efb30b6afbda3ede929ffbeca13fad8bd1ce4be00c547987b50900043e22"
+  },
+  {
+   "path": "assets/f32b.lod2.jwm",
+   "bytes": 43587,
+   "sha256": "022647637fb1a39141e17d270c55d632b11fbe1ceb95670b081455a0761b940b"
+  },
+  {
+   "path": "assets/f32c.lod1.jwm",
+   "bytes": 301737,
+   "sha256": "8d03ad60a7df76f6812c9c8244e98c3fa50953e4cf1280f159aba5594c958c5c"
+  },
+  {
+   "path": "assets/f32c.lod2.jwm",
+   "bytes": 110674,
+   "sha256": "64bac94ea3ef787f0121a2c0962505b8dd2dfe430b376f43a4d2ec25d486e7f1"
+  },
+  {
    "path": "assets/fist.lod1.jwm",
    "bytes": 122824,
    "sha256": "38936a71d191a4dc09b44fdb21ebe17d40ae91fb5dfd10d49e3fd845e6c3d54d"
@@ -2047,6 +2387,26 @@
    "sha256": "fb8017f1485819a628a512a141788113bbb0b720d1dab9b0b090dd1767b9d3e9"
   },
   {
+   "path": "assets/lance.lod1.jwm",
+   "bytes": 578892,
+   "sha256": "65ef25a60d44f24550ae104d3cbc05c1413354f7636a930d3cd8da6f3d199bf6"
+  },
+  {
+   "path": "assets/lance.lod2.jwm",
+   "bytes": 213754,
+   "sha256": "2603e446f208b46850772e8eb273999bc583a6f4bf0b2825716b6f1494a48b1f"
+  },
+  {
+   "path": "assets/launch.lod1.jwm",
+   "bytes": 688923,
+   "sha256": "d7d0c0702ccaac4edf52a5155379718c4ee7d3fc7199490fd2b19f551f27ad95"
+  },
+  {
+   "path": "assets/launch.lod2.jwm",
+   "bytes": 253731,
+   "sha256": "c0315bc3a8a921d0a8ca27156a8ceb95c40cefbad2239e563851fb664aff2b34"
+  },
+  {
    "path": "assets/lion.lod1.jwm",
    "bytes": 498147,
    "sha256": "995b6d574f56b53d50e1242167de0efb50b778a01755fef972ede3ae6a4690c9"
@@ -2065,6 +2425,16 @@
    "path": "assets/loco.lod2.jwm",
    "bytes": 253639,
    "sha256": "8bd81406522b1f88f6ff693dbc0476650b5d3d2c5ab2a5aecffbd151b47ba22d"
+  },
+  {
+   "path": "assets/mammo.lod1.jwm",
+   "bytes": 937445,
+   "sha256": "f37c2d5a0fb85827792766d5e5a2afb70f7aaf33eebd10fee3fed71fa49f68c0"
+  },
+  {
+   "path": "assets/mammo.lod2.jwm",
+   "bytes": 343317,
+   "sha256": "44e5488f016b8584f5039e4e1a690054e5ae444ff6881039991f1bbf0e85b448"
   },
   {
    "path": "assets/mantis.lod1.jwm",
@@ -2155,6 +2525,16 @@
    "path": "assets/neon.lod2.jwm",
    "bytes": 113431,
    "sha256": "ecb514501c170b435aabc1e447aaf3c33e5ce2a1a03810cce34b240102a65114"
+  },
+  {
+   "path": "assets/nuker.lod1.jwm",
+   "bytes": 737485,
+   "sha256": "1bfb978229a61668a156f1af11d836554f49c637b23b473f9abe096b40117b06"
+  },
+  {
+   "path": "assets/nuker.lod2.jwm",
+   "bytes": 287387,
+   "sha256": "a56dd3ad4de9feecb989dc5ee083e329e31618ad4283ca06fcf88e67880bf024"
   },
   {
    "path": "assets/octo.lod1.jwm",
@@ -2437,6 +2817,16 @@
    "sha256": "84addb26a3a58e1f142a3a4ebee74ac0fce9f7fd892a2f6245d129c7ea07e00d"
   },
   {
+   "path": "assets/panth.lod1.jwm",
+   "bytes": 606299,
+   "sha256": "d48289b192cba936cf7f1eb3d6c07bb06a159795a4058293a202add1c1d55ec2"
+  },
+  {
+   "path": "assets/panth.lod2.jwm",
+   "bytes": 223487,
+   "sha256": "e1c8d9f4f741d103df4fbd3960c96d851111cdd441d199b9c69e26a5005739f9"
+  },
+  {
    "path": "assets/pengu.lod1.jwm",
    "bytes": 406246,
    "sha256": "9a32f67f3391e69130f61b8306923d57d7dbeda5790a0d7974360a890fbe262e"
@@ -2445,6 +2835,16 @@
    "path": "assets/pengu.lod2.jwm",
    "bytes": 147064,
    "sha256": "288b455c2749fa8a9d1175b8ba4bdaf57483c64a5486cf5d9762ff5f308a458d"
+  },
+  {
+   "path": "assets/pigbl.lod1.jwm",
+   "bytes": 187027,
+   "sha256": "889f04772bbe88fc5797fa8d1b56fcd74c5ab958c090e57bea7711214f0505d8"
+  },
+  {
+   "path": "assets/pigbl.lod2.jwm",
+   "bytes": 105891,
+   "sha256": "cc0c308ceea755c2ce96a1aecdbaaed6d6f73676a61d2a720094b82b6aaccdce"
   },
   {
    "path": "assets/pipe.lod1.jwm",
@@ -2487,6 +2887,16 @@
    "sha256": "7e00fbac4643bbb092cb4fca8c900f26cafd7b4f6041c4391b1d9c5514a6a55d"
   },
   {
+   "path": "assets/ringer.lod1.jwm",
+   "bytes": 465545,
+   "sha256": "8b8099361889c04d4c9a542e1b2eda49477dc51f501021fca0dd0e9e59d02151"
+  },
+  {
+   "path": "assets/ringer.lod2.jwm",
+   "bytes": 178265,
+   "sha256": "f5f4eb62816125c63fda7936b5b1ffed50bba00e228ae5c3139c13718ba9a127"
+  },
+  {
    "path": "assets/roller.lod1.jwm",
    "bytes": 426717,
    "sha256": "4dc8a8a468321a6c1179566327744571f606ebc053961f6cef928d0b0652ad5e"
@@ -2495,6 +2905,16 @@
    "path": "assets/roller.lod2.jwm",
    "bytes": 158629,
    "sha256": "947451fbef5a4004b18fc402f908d8ebb78dc0b28f9e970958e92ad9715221e7"
+  },
+  {
+   "path": "assets/saber.lod1.jwm",
+   "bytes": 499468,
+   "sha256": "ce3214f64a8cc8f4489091eefb49cf56ad8bbf2fa60f0707d617463e999175d7"
+  },
+  {
+   "path": "assets/saber.lod2.jwm",
+   "bytes": 187381,
+   "sha256": "bd0682a952d9c5530f2417b4f71263eed4a2fffd262629f27d4333e2be99de81"
   },
   {
    "path": "assets/scorp.lod1.jwm",
@@ -2557,6 +2977,16 @@
    "sha256": "1aa40392ab9ce9f36eec109cbf38619a4bfef16ea13eeb88676f540fbc827a00"
   },
   {
+   "path": "assets/sloth.lod1.jwm",
+   "bytes": 1096669,
+   "sha256": "d95c87689f8b266d474da5ea53b6c2dd7c16eeb73549f53eccdf8309546fe3fa"
+  },
+  {
+   "path": "assets/sloth.lod2.jwm",
+   "bytes": 396869,
+   "sha256": "aa409aefa490e5e278d8caf6ee4ec8eab682dc7487ec8b7e3173735652989c49"
+  },
+  {
    "path": "assets/sphinx.lod1.jwm",
    "bytes": 850877,
    "sha256": "232e961a2b7b23b33d4e7a13b73fb3858d640662462d5672c4cccccaaf032f88"
@@ -2565,6 +2995,16 @@
    "path": "assets/sphinx.lod2.jwm",
    "bytes": 323062,
    "sha256": "937548542664f5df15cb6ce524ed1b36514fabe2d34de707417dcf13bbb4b80b"
+  },
+  {
+   "path": "assets/steed.lod1.jwm",
+   "bytes": 841202,
+   "sha256": "ca52e65812cfa47275522d2a1a82450c2e0b4874b87a133119a537a35ec3d1a5"
+  },
+  {
+   "path": "assets/steed.lod2.jwm",
+   "bytes": 298150,
+   "sha256": "277646081f52ae038496dad3c9a9a1cae87267d453b72d7c2668c11c33acfed1"
   },
   {
    "path": "assets/sub.lod1.jwm",
@@ -2660,6 +3100,16 @@
    "path": "assets/ufo.lod2.jwm",
    "bytes": 125229,
    "sha256": "4d4d7b94a8cff788b8cd6875d27a2353f1fb02473e1f5864b2e52fcca35ec451"
+  },
+  {
+   "path": "assets/voider.lod1.jwm",
+   "bytes": 928542,
+   "sha256": "6997e3b5784379823c35288d816282969f959a006a5853a3d08738ea72a185c4"
+  },
+  {
+   "path": "assets/voider.lod2.jwm",
+   "bytes": 335190,
+   "sha256": "36290dd339136fedf25eabeee60dd0b989130a7af1a2958177d9b4e6b3fdb27e"
   },
   {
    "path": "assets/volc.lod1.jwm",
@@ -2819,7 +3269,7 @@
   {
    "path": "controller.html",
    "bytes": 861,
-   "sha256": "c126416a787eaaedcae919bb9e392ef0743a43d461e64121c8695f99e0a6d73c"
+   "sha256": "c9d82273ad6305c25484243d7bf8e9bbccd55f248e7aaecffc2dc914daac2df5"
   },
   {
    "path": "fonts/LICENSES.txt",
@@ -3262,6 +3712,36 @@
    "sha256": "7bd8316fbef5e45824bc13fc876f153bfc9646e8ae03c712b4f0556e32e4e534"
   },
   {
+   "path": "img/m27.webp",
+   "bytes": 27192,
+   "sha256": "299c7a9c80216d47cca5f40f60adbde961003f76e6238bd39868b00ae4f3bcfb"
+  },
+  {
+   "path": "img/m28.webp",
+   "bytes": 29944,
+   "sha256": "9e3089ba789df0664194e0deeb1335d216db3f8a195bacc11e1d57ac5b7b3299"
+  },
+  {
+   "path": "img/m29.webp",
+   "bytes": 29782,
+   "sha256": "8578b3e623be474de741854d52fe92874cde117f1c9c5bf8016c6db312096792"
+  },
+  {
+   "path": "img/m30.webp",
+   "bytes": 20328,
+   "sha256": "17d7acd7c71a7fedb43a2b1528ca56f9dfa4b3997b12a9e9937f09777c591385"
+  },
+  {
+   "path": "img/m31.webp",
+   "bytes": 27880,
+   "sha256": "a3bea3e056f9aaf2ed25bc5c4e3243ebd95890f4087c8e4f21ad587d12a1dd46"
+  },
+  {
+   "path": "img/m32.webp",
+   "bytes": 33096,
+   "sha256": "62c9b4356a932b35d2bcbb3ccec686e77268bfab9efee1934b79dcf7d446d80d"
+  },
+  {
    "path": "img/star.webp",
    "bytes": 6112,
    "sha256": "61431015f6a52e6b2414b34b9d6286f6bc4d49b5f4af8b173484160ee3f164de"
@@ -3269,7 +3749,7 @@
   {
    "path": "index.html",
    "bytes": 946,
-   "sha256": "5adfead5561f68c4a2958bca19719ecc54ecba1e4ded6e3b8b95aaf402adc026"
+   "sha256": "c62975fd9c5d9d78c89e8c21d6b47b05d78796956b70a9a97b4cb64dd21dfaf4"
   }
  ]
 }
