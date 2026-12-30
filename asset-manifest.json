@@ -1,5 +1,5 @@
 {
- "build": "0.18.0-f4ec8cfb",
+ "build": "0.19.0-1925a31d",
  "files": [
   {
    "path": "app/bundler-D_81M8LJ.js",
@@ -7,19 +7,19 @@
    "sha256": "d7d6d433a9485ec64215f6ab907e6e91c5d63527eb7423f5da2134b714c21366"
   },
   {
-   "path": "app/controller-BMq3Z7nU.js",
-   "bytes": 8557,
-   "sha256": "f51487e790e4272a33a6ecc82dbe332e6b231b6e3b221df621ae2d3434a53db3"
-  },
-  {
    "path": "app/controller-CXVTTycH.css",
    "bytes": 32744,
    "sha256": "32e9e0031c9c65c26497d4a332ce23db426459d02462bf77d5474e38c1740cac"
   },
   {
-   "path": "app/index-CnU70JT5.js",
-   "bytes": 1206016,
-   "sha256": "0abf2f2a136939439bc0035406f48c486dedf110e6fd10bf771621fa52386a77"
+   "path": "app/controller-CsOEMV4H.js",
+   "bytes": 8562,
+   "sha256": "b601f87571c7f41bb715ff77b37e9dc7a4e3e4cf87948fef93608b8cd161f7e2"
+  },
+  {
+   "path": "app/index-DEFKy9z5.js",
+   "bytes": 1216935,
+   "sha256": "4ce535642dcaafaffc74a1f6fb6297f56f15c1963cfdc8d42c2118fc82905e5a"
   },
   {
    "path": "app/index-trGEWCPg.css",
@@ -27,14 +27,14 @@
    "sha256": "4a3cfc46fa2668c1cda0ae150371c27e9e1c0994fa88772753748fbd45afde68"
   },
   {
-   "path": "app/progress-ClOg_yrK.js",
-   "bytes": 96660,
-   "sha256": "572554ea69c18fff178641ed49ec10d459f4c9d05825bb01b3d3bb9771417068"
+   "path": "app/progress-CBsTs1dG.js",
+   "bytes": 110952,
+   "sha256": "26b487b57d7c4e42de9fafd6c52f9430c2ee18416b2190e1d32bed074455c9c4"
   },
   {
-   "path": "app/rooms-DcRvkajW.js",
-   "bytes": 10717,
-   "sha256": "0c9f41910d768073bb8a9fea17fceb3d349ad2f95a88649704a8f633150b5806"
+   "path": "app/rooms-BX8FwG0l.js",
+   "bytes": 10712,
+   "sha256": "93ea6358d03447609d606b1d77534643c0157451ad3b66f57dcbf93bbf12eb8d"
   },
   {
    "path": "app/strings-BA-VwnAk.css",
@@ -42,9 +42,9 @@
    "sha256": "2eca2408a8bad4ac1af3470577a05f989e491074aaba2ff65cbd58041a86029e"
   },
   {
-   "path": "app/strings-DO7ZwpIA.js",
-   "bytes": 269367,
-   "sha256": "8c9a1d8842cb83b1d895f454a057b9cdb84961343db0a70031317b2f7cc9c325"
+   "path": "app/strings-DumDPdYx.js",
+   "bytes": 273385,
+   "sha256": "608336c2a50e0e4326d9f51e2e41f11b1d03421f1dda1c530521867c592832fd"
   },
   {
    "path": "assets/anchor.lod1.jwm",
@@ -2819,7 +2819,7 @@
   {
    "path": "controller.html",
    "bytes": 861,
-   "sha256": "35fd03185f704410f51eaf05ddc8a9ddff84cd3d612d6fade9f1889e5ff429c4"
+   "sha256": "c126416a787eaaedcae919bb9e392ef0743a43d461e64121c8695f99e0a6d73c"
   },
   {
    "path": "fonts/LICENSES.txt",
@@ -3269,7 +3269,7 @@
   {
    "path": "index.html",
    "bytes": 946,
-   "sha256": "fb5361eda8361eea8fe46aecbc073e67fcf6ab0d6238a409cd4afea7824dd092"
+   "sha256": "5adfead5561f68c4a2958bca19719ecc54ecba1e4ded6e3b8b95aaf402adc026"
   }
  ]
 }
