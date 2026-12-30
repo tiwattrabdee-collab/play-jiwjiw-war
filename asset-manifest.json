@@ -1,5 +1,5 @@
 {
- "build": "0.25.0-f06aafd8",
+ "build": "0.25.1-87849252",
  "files": [
   {
    "path": "app/bundler-D_81M8LJ.js",
@@ -17,14 +17,14 @@
    "sha256": "32e9e0031c9c65c26497d4a332ce23db426459d02462bf77d5474e38c1740cac"
   },
   {
-   "path": "app/index-25I8-pXq.js",
-   "bytes": 1447638,
-   "sha256": "faa2be102cd6ea0ab64c1eb13593e5ab7b46f0b05783c08b578964a32d3c1627"
-  },
-  {
    "path": "app/index-BsfepsWs.css",
    "bytes": 57974,
    "sha256": "4f469b7c60f2c956ec900d0b582b386e44d3e996577cea171a738471519b6307"
+  },
+  {
+   "path": "app/index-CE8L4Chz.js",
+   "bytes": 1447696,
+   "sha256": "0087c86035b063d7fe9d4bfd87f4302de9c84e7cf06a0e7394c113cf3e0a5fae"
   },
   {
    "path": "app/progress-CknIlaUe.js",
@@ -4049,7 +4049,7 @@
   {
    "path": "controller.html",
    "bytes": 861,
-   "sha256": "22b08f7f2d7661e92426d4ae504134a16cf458e9c19b0145c1bc6adef425a016"
+   "sha256": "e54733f7677a5fef26608a1bf99398a8aa91a0390e592dcbfff37ed13d1b400a"
   },
   {
    "path": "fonts/LICENSES.txt",
@@ -4579,7 +4579,7 @@
   {
    "path": "index.html",
    "bytes": 946,
-   "sha256": "1c588baf7fbc3ac2c9ec5d1013b44df4e5dac12020ec8ba16a9e768885e883dc"
+   "sha256": "c528d2359165f783c4cecd7c2f3ad6adb18331aef39ebd7e826ddaf7246b08e3"
   }
  ]
 }
