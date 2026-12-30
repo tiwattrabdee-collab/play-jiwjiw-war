@@ -1,5 +1,5 @@
 {
- "build": "0.21.0-ebc2b856",
+ "build": "0.22.0-3072f3d0",
  "files": [
   {
    "path": "app/bundler-D_81M8LJ.js",
@@ -7,24 +7,24 @@
    "sha256": "d7d6d433a9485ec64215f6ab907e6e91c5d63527eb7423f5da2134b714c21366"
   },
   {
-   "path": "app/controller-BM10Coj7.js",
-   "bytes": 8552,
-   "sha256": "9c224a953cf3a33ec4842e3ee5b64d668146d933a35f536054aa81a7ac110027"
-  },
-  {
    "path": "app/controller-CXVTTycH.css",
    "bytes": 32744,
    "sha256": "32e9e0031c9c65c26497d4a332ce23db426459d02462bf77d5474e38c1740cac"
   },
   {
-   "path": "app/index-BoQ_oqir.js",
-   "bytes": 1310150,
-   "sha256": "e2216a359d3b16d00047fd271c991d808b49f6dab70fc4ea680490137a718138"
+   "path": "app/controller-DW-d4bFR.js",
+   "bytes": 8552,
+   "sha256": "2a9129a1b16673299cbcc99249ea8e0960cd8a2498540626955a2fa858f797d2"
   },
   {
-   "path": "app/index-trGEWCPg.css",
-   "bytes": 56679,
-   "sha256": "4a3cfc46fa2668c1cda0ae150371c27e9e1c0994fa88772753748fbd45afde68"
+   "path": "app/index-BsfepsWs.css",
+   "bytes": 57974,
+   "sha256": "4f469b7c60f2c956ec900d0b582b386e44d3e996577cea171a738471519b6307"
+  },
+  {
+   "path": "app/index-C3DvIA1B.js",
+   "bytes": 1311300,
+   "sha256": "4b32c52fcee10844e90fc7fc1a7a7468140d402bf2987ec38664a413a2c3f473"
   },
   {
    "path": "app/progress-DnW01AwS.js",
@@ -32,9 +32,9 @@
    "sha256": "70a49810ac2ee5dc069736a09164edbc0e0c807baa000125ed515e6adefee787"
   },
   {
-   "path": "app/rooms-CFDqDu-2.js",
+   "path": "app/rooms-CHkQW_99.js",
    "bytes": 10717,
-   "sha256": "0d6a004bff2741d0fe64c79c528e125a0529390663750da11f9da60a221ea797"
+   "sha256": "be0044e26eea496a12ffab01ab6a7ddc539ca64675b062a8dc21a45b49fe86dc"
   },
   {
    "path": "app/strings-BA-VwnAk.css",
@@ -42,9 +42,9 @@
    "sha256": "2eca2408a8bad4ac1af3470577a05f989e491074aaba2ff65cbd58041a86029e"
   },
   {
-   "path": "app/strings-CnsX2sb9.js",
-   "bytes": 280787,
-   "sha256": "d93747b60d04936629a8332530480ba3e560c7271834a1f1dde30f45bd2ee0ef"
+   "path": "app/strings-YY3pbONe.js",
+   "bytes": 281020,
+   "sha256": "894aacc805a8b6c7927395bd3089e351da58ba6733ff6b29ece72cbaceef35e2"
   },
   {
    "path": "assets/anchor.lod1.jwm",
@@ -3339,7 +3339,7 @@
   {
    "path": "controller.html",
    "bytes": 861,
-   "sha256": "abd5749b4fb0b4022031bafccf365f41921320201937298c0a6e12d3932fd5d1"
+   "sha256": "cae50aee0e99854e8440f3f12df35b3beb8bc977a844472bfae0fab8208f7e5f"
   },
   {
    "path": "fonts/LICENSES.txt",
@@ -3824,7 +3824,7 @@
   {
    "path": "index.html",
    "bytes": 946,
-   "sha256": "63174386e7f6d6eadff8b28268f3842953a7f7141dee962affff9e19d3ebb6c0"
+   "sha256": "4d8dc9f47142dea7fa933448b74a3194f46a32f70edc3164090fb60d95813c59"
   }
  ]
 }
