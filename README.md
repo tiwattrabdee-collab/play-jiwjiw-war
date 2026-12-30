@@ -1,4 +1,4 @@
-# JIWJIW WAR 0.14.1 (test build 658917c6)
+# JIWJIW WAR 0.14.2 (test build fdcea153)
 Play: https://tiwattrabdee-collab.github.io/play-jiwjiw-war/
 
 Compiled test build, 1 to 4 players. Phones and other screens connect directly to the screen that opens the room (WebRTC, introduced by the free PeerJS broker, MIT licence). Characters, art, logo and game are the property of their owner; all rights reserved.
