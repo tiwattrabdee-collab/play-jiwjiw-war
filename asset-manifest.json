@@ -1,5 +1,5 @@
 {
- "build": "0.15.0-97cf1e28",
+ "build": "0.16.0-fa1dab3a",
  "files": [
   {
    "path": "app/bundler-D_81M8LJ.js",
@@ -7,44 +7,44 @@
    "sha256": "d7d6d433a9485ec64215f6ab907e6e91c5d63527eb7423f5da2134b714c21366"
   },
   {
-   "path": "app/controller-BPn-fMrz.css",
-   "bytes": 12504,
-   "sha256": "7c1e7a6efea7277d4946ab97a83a21a67a576ad2e18ad31ea81c446d18f4be19"
+   "path": "app/controller-CXVTTycH.css",
+   "bytes": 32744,
+   "sha256": "32e9e0031c9c65c26497d4a332ce23db426459d02462bf77d5474e38c1740cac"
   },
   {
-   "path": "app/controller-C8g1PHHr.js",
-   "bytes": 8661,
-   "sha256": "cfed919facccccc539357849618e4fcc95eda2c2f778023da8389d2c509e2ce4"
+   "path": "app/controller-Dc1P6XEc.js",
+   "bytes": 8557,
+   "sha256": "3119c75aeaf075a22f24ee91496394286a079532651077f1f76071008b0544ae"
   },
   {
-   "path": "app/index-2GRttQza.js",
-   "bytes": 1132719,
-   "sha256": "546ad0fbf67b082a6c15e3b12d36de57a87a5344369c6bb36f4c5062981939ca"
+   "path": "app/index-frNphYuI.js",
+   "bytes": 1135858,
+   "sha256": "b61a15e8e9833547361573605fe81f4b4b9fcb339b1ac779992b92ea25aabd20"
   },
   {
-   "path": "app/index-NgXpgmq1.css",
-   "bytes": 26296,
-   "sha256": "5b5e755f5090e355b806994203906e4a9d605f5d33540852b938b0abc9c06d65"
+   "path": "app/index-trGEWCPg.css",
+   "bytes": 56679,
+   "sha256": "4a3cfc46fa2668c1cda0ae150371c27e9e1c0994fa88772753748fbd45afde68"
   },
   {
-   "path": "app/progress-CCMMyDHJ.js",
-   "bytes": 80522,
-   "sha256": "67164ab65cb412993b0eecfb1c8f4aad9271504f7f0d45b8f28691a329bf7372"
+   "path": "app/progress-BkBdQeuQ.js",
+   "bytes": 96005,
+   "sha256": "ba227e79efe036d80f3423498bfe3d87f27e1148411d42f98d0dd69e819d23fb"
   },
   {
-   "path": "app/rooms-WuLtUGvN.js",
+   "path": "app/rooms-fDBAfMaV.js",
    "bytes": 10717,
-   "sha256": "d3d9fea1aed72c2190c3b1ccd4c630a2e7cb4fb2f251b943c0755e7cf34ed543"
-  },
-  {
-   "path": "app/strings--iofZHt0.js",
-   "bytes": 243895,
-   "sha256": "ebdbf184d91ad9ae5d19af23752f3df873051e77a8ad2a78b07bc4e14fe2892a"
+   "sha256": "96f0d403546d10429931ebd45c72021d8e4d9c3d6759e1c7c88aa919ecd81135"
   },
   {
    "path": "app/strings-BA-VwnAk.css",
    "bytes": 356,
    "sha256": "2eca2408a8bad4ac1af3470577a05f989e491074aaba2ff65cbd58041a86029e"
+  },
+  {
+   "path": "app/strings-DSd40eP0.js",
+   "bytes": 263439,
+   "sha256": "3f2e38c3ed227ee354d38e31c40b724b23c2183936a3279475417763bdac2cb3"
   },
   {
    "path": "assets/anchor.lod1.jwm",
@@ -2759,7 +2759,182 @@
   {
    "path": "controller.html",
    "bytes": 861,
-   "sha256": "4b014aa4a741443a69612103eae526fe80f9400a4ded66aa9158c99108ca4f84"
+   "sha256": "4a65270a9e1a75265c156bdb69eb45839e8d636a4635ec53fffa1cf28b13f15d"
+  },
+  {
+   "path": "fonts/LICENSES.txt",
+   "bytes": 57376,
+   "sha256": "2f5f340a5f9176c3349fdf9d9b54f5c2b84cb13e880a14f802475348f8b56299"
+  },
+  {
+   "path": "fonts/baloo-2-devanagari-500.woff2",
+   "bytes": 50796,
+   "sha256": "ae460c7997e8ff09cf7f36134b12b2cb4e930299d96d327f2eee0f0023422156"
+  },
+  {
+   "path": "fonts/baloo-2-devanagari-700.woff2",
+   "bytes": 51160,
+   "sha256": "75400d56149145294522ea1802fe1beb0e02c17e6ae6304792e6c92fd9377df8"
+  },
+  {
+   "path": "fonts/baloo-2-latin-600.woff2",
+   "bytes": 14248,
+   "sha256": "c64b43d17510c294692e6e290e9ca638e5a99a1f609992784adce55379223426"
+  },
+  {
+   "path": "fonts/baloo-2-latin-700.woff2",
+   "bytes": 14240,
+   "sha256": "ac692552489ab26c29315a4b3137fe54e82bcb225d8ccd389f3aac8d4fb191ae"
+  },
+  {
+   "path": "fonts/baloo-2-latin-ext-600.woff2",
+   "bytes": 2792,
+   "sha256": "fade4a1d2744bc2e448fe3fdcc1fe735c5466e2281983e7a899919ceaa359684"
+  },
+  {
+   "path": "fonts/baloo-2-latin-ext-700.woff2",
+   "bytes": 2796,
+   "sha256": "9cf549f95593181680f70bbb232b4905101f8e695f51e4caed0fb5227d9718c5"
+  },
+  {
+   "path": "fonts/baloo-2-vietnamese-600.woff2",
+   "bytes": 2880,
+   "sha256": "02e9b1e1ae935037205cf87184b8a24b11b205c8f8a7d8145e4e19f2ebde2d29"
+  },
+  {
+   "path": "fonts/baloo-2-vietnamese-700.woff2",
+   "bytes": 2836,
+   "sha256": "3a637ca6eac1eb3161f3dc3520d9b47f547ea176c8f1717686a736c3d296af59"
+  },
+  {
+   "path": "fonts/baloo-bhaijaan-2-arabic-500.woff2",
+   "bytes": 16644,
+   "sha256": "ce3a3ecef97685cf3c1c7f8656ad5fd53e7ad00edc675684c2b3ea828e1d76f5"
+  },
+  {
+   "path": "fonts/baloo-bhaijaan-2-arabic-700.woff2",
+   "bytes": 16724,
+   "sha256": "ab8f61a699afad434c3ba9f0eff73590731b2437bdc6781535bdf2b294faf8b1"
+  },
+  {
+   "path": "fonts/baloo-da-2-bengali-500.woff2",
+   "bytes": 41232,
+   "sha256": "7b8dd9a6f590b0e140c6fc42f38d6c918ecf4056dd7afc992fb0021075824c91"
+  },
+  {
+   "path": "fonts/baloo-da-2-bengali-700.woff2",
+   "bytes": 39948,
+   "sha256": "d7d03b11ca1887b03552afdc6457751b139a79531288f64a8574462da9917409"
+  },
+  {
+   "path": "fonts/baloo-thambi-2-tamil-500.woff2",
+   "bytes": 13548,
+   "sha256": "348186130491edf1d62c3b8980e1dc3379323f57660596486a217d7ac31cf8c6"
+  },
+  {
+   "path": "fonts/baloo-thambi-2-tamil-700.woff2",
+   "bytes": 13308,
+   "sha256": "79cedb3d5cac306cac1797e84f8f12193a726b79a2e23c0d95e316e33a7c22d9"
+  },
+  {
+   "path": "fonts/chiron-goround-tc-chinese-traditional-600.woff2",
+   "bytes": 71016,
+   "sha256": "fa26cff4090898ddabee32989760abe41f6c98ffc9ed09f1db51e0b9794fbb19"
+  },
+  {
+   "path": "fonts/chiron-goround-tc-chinese-traditional-800.woff2",
+   "bytes": 71616,
+   "sha256": "6a8cf125c6ee84d00afdc47ceb24dd55cb7cefd0b1da6a2a253cb41eb05b8470"
+  },
+  {
+   "path": "fonts/fredoka-latin-500.woff2",
+   "bytes": 12116,
+   "sha256": "29188e3f2450aed27222f109cedd67c6a58f81cd70707d956e2f1e0950735414"
+  },
+  {
+   "path": "fonts/fredoka-latin-600.woff2",
+   "bytes": 12320,
+   "sha256": "0743066b09fc2872764a77a82b61e35210a6fe8e30f4c47644f18eb8f2e1a6f8"
+  },
+  {
+   "path": "fonts/jua-korean-400.woff2",
+   "bytes": 54604,
+   "sha256": "8fbafb9d13d1a069bfb6c50ecaa8d5f209a655a2526534c9d40847cdf7715f24"
+  },
+  {
+   "path": "fonts/kantumruy-pro-khmer-500.woff2",
+   "bytes": 11140,
+   "sha256": "c70b4f6451d369070ba4ee22c6b83398b4e30584031441385987a3cbc054acbc"
+  },
+  {
+   "path": "fonts/kantumruy-pro-khmer-700.woff2",
+   "bytes": 10744,
+   "sha256": "e17810f1b6e2eda5d43e541817a312163bb0fc629ae701a3cf797bb55f642c26"
+  },
+  {
+   "path": "fonts/m-plus-rounded-1c-cyrillic-700.woff2",
+   "bytes": 4484,
+   "sha256": "da1fecf16f2b4b87513e70f35c6e7fdb154645e30dfcaa7b3a9d44b4d37984ee"
+  },
+  {
+   "path": "fonts/m-plus-rounded-1c-cyrillic-800.woff2",
+   "bytes": 4416,
+   "sha256": "253f06e47724581ab4ad21a961990b443f532278593bd6087983fbe22f2bc762"
+  },
+  {
+   "path": "fonts/m-plus-rounded-1c-japanese-700.woff2",
+   "bytes": 38304,
+   "sha256": "8798a54f3704685e00b3631f189ea966b4a75b59148e023aca4ef6f443c7b233"
+  },
+  {
+   "path": "fonts/m-plus-rounded-1c-japanese-800.woff2",
+   "bytes": 38876,
+   "sha256": "ef3332c42a4053c2dbe5dd2c79fdca36b271f5fd706372a785bcc921f83d0818"
+  },
+  {
+   "path": "fonts/mitr-thai-500.woff2",
+   "bytes": 13292,
+   "sha256": "071a7862c52705b1470bd095f2e858f7c731fb4b74e48574fb11ee8937863f21"
+  },
+  {
+   "path": "fonts/mitr-thai-600.woff2",
+   "bytes": 13324,
+   "sha256": "e2adeb58a7fdbfdaa713f586718bbc6fec1266f2a543fb82ec049accd48fe60d"
+  },
+  {
+   "path": "fonts/noto-sans-lao-looped-lao-600.woff2",
+   "bytes": 7024,
+   "sha256": "885d18ae3d1474054eb261a131c08af82a197c98e8f157e761f644f15b93f57b"
+  },
+  {
+   "path": "fonts/noto-sans-lao-looped-lao-800.woff2",
+   "bytes": 7064,
+   "sha256": "e4a3bc709118534339d6a7334e0dcf4decfdbfd734efcdf380040cb1da4f0116"
+  },
+  {
+   "path": "fonts/padauk-myanmar-700.woff2",
+   "bytes": 16988,
+   "sha256": "d746ccbbb87fa823e6f1e7d7b4898fa0a7b14f5220666db18e7d239a8cb6cd31"
+  },
+  {
+   "path": "fonts/zcool-kuaile-chinese-simplified-400.woff2",
+   "bytes": 30576,
+   "sha256": "4e52f0b7364038c21af6fae4b4d4f8caeb801a8cffc054438e0de2c18ad910e3"
+  },
+  {
+   "path": "img/face-gobu-a.webp",
+   "bytes": 10418,
+   "sha256": "aef4161fb16aaf49f1e39562d27ea6b4d7053a891b2ba6f09a9d25b801cb4e55"
+  },
+  {
+   "path": "img/face-gobu-h.webp",
+   "bytes": 10398,
+   "sha256": "c12c2a64ae06ef54de117948b1f08037041608ce88163d08f6581f53216b9ee1"
+  },
+  {
+   "path": "img/face-gobu-w.webp",
+   "bytes": 10184,
+   "sha256": "4becc3a15ff4e21d229620c0313b4b3fe1f88b13d7362ddde9f6cb416799ac60"
   },
   {
    "path": "img/face-gobu.webp",
@@ -2767,9 +2942,39 @@
    "sha256": "99572f7e2b66b9fad48d5586c5943171a5a444db5f34b9dbd33684885f0eb4cc"
   },
   {
+   "path": "img/face-gon-a.webp",
+   "bytes": 7472,
+   "sha256": "caafd4e8aa98de5066f53c603cca72e81400cb8ff31a7c7b4ff93470d20b91c9"
+  },
+  {
+   "path": "img/face-gon-h.webp",
+   "bytes": 7052,
+   "sha256": "0a08a5c3fd3b054005cc075b7370507092779546cb5d7ddc8b2e39bdc7bd1314"
+  },
+  {
+   "path": "img/face-gon-w.webp",
+   "bytes": 7248,
+   "sha256": "24b1580b1454788faf82b937c168e52583d18c4b5046f14cd6d7748aa2b35d6a"
+  },
+  {
    "path": "img/face-gon.webp",
    "bytes": 7126,
    "sha256": "761707ae49943e71175ab45b91bda4645521cf3f693c5cd697e76a95404f31ee"
+  },
+  {
+   "path": "img/face-khai-a.webp",
+   "bytes": 10008,
+   "sha256": "38a18ffe18969cf7a800d019fc01238f18f26189e8c634ac5044fca52cc5c1be"
+  },
+  {
+   "path": "img/face-khai-h.webp",
+   "bytes": 9482,
+   "sha256": "3f892939c7db37e1d6afb08425ff5d70793f5ea98f3406afc9d45bb458f6559c"
+  },
+  {
+   "path": "img/face-khai-w.webp",
+   "bytes": 8862,
+   "sha256": "d0a03d48ede825582591dfa52e29874660aaa133f5a16464a3711d8c8ef3780a"
   },
   {
    "path": "img/face-khai.webp",
@@ -2777,9 +2982,39 @@
    "sha256": "54893a7378e42683746aa67473e916ff5b486d37d9c8a22d6988a6cfb577389e"
   },
   {
+   "path": "img/face-kido-a.webp",
+   "bytes": 9020,
+   "sha256": "e0c7fde6f5a5619ae15d34ad2e77e7a8eab95d22a78b50e7705312fd02b2d3ad"
+  },
+  {
+   "path": "img/face-kido-h.webp",
+   "bytes": 8886,
+   "sha256": "17c1a57cdab0e837a40569787cedac6f1015889426c19eab91f8e2d26f8fdc73"
+  },
+  {
+   "path": "img/face-kido-w.webp",
+   "bytes": 8648,
+   "sha256": "87aaf606b023be960457880bb095928ca03ddb23553e3a3de3fc67d743fc58ba"
+  },
+  {
    "path": "img/face-kido.webp",
    "bytes": 8942,
    "sha256": "1527cf36f7eb8c57adaa783d7a48ce5e1caf4488074fda3149151b7bd6cf840f"
+  },
+  {
+   "path": "img/face-pak-a.webp",
+   "bytes": 7682,
+   "sha256": "5a5ad6c2f03e1569968deb9b1e43b905f26bc2609405291239faf14ae972d789"
+  },
+  {
+   "path": "img/face-pak-h.webp",
+   "bytes": 7736,
+   "sha256": "8c84790503d96a8d67ce1659877246ffe8b66c8b2f798e53bcd584882240b88c"
+  },
+  {
+   "path": "img/face-pak-w.webp",
+   "bytes": 8004,
+   "sha256": "1ec58ef74087c88e13f767a0844b6ac67051b41db32859ee81c0964947b95367"
   },
   {
    "path": "img/face-pak.webp",
@@ -2974,7 +3209,7 @@
   {
    "path": "index.html",
    "bytes": 946,
-   "sha256": "63ad8d602dcbfaed5306a3963a78a3fdc0ead742e8479919753529e4a80930bb"
+   "sha256": "8e91c7776ddd876488db64e8ebe077405312641c030d305253bed8fbc6f0e645"
   }
  ]
 }
