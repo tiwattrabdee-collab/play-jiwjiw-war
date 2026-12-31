@@ -1,5 +1,5 @@
 {
- "build": "0.27.0-c22da0dc",
+ "build": "0.27.1-fdfbe016",
  "files": [
   {
    "path": "app/bundler-D_81M8LJ.js",
@@ -12,9 +12,14 @@
    "sha256": "32e9e0031c9c65c26497d4a332ce23db426459d02462bf77d5474e38c1740cac"
   },
   {
-   "path": "app/controller-bqEnP3AZ.js",
+   "path": "app/controller-krhSaM40.js",
    "bytes": 8552,
-   "sha256": "e198421caec95d0e367096aad0a8f56d1be389853bd02a243c3fa5f9d87cf27b"
+   "sha256": "af5f1cde3b707ee2a82e289b016c5d986fa2e6e23f1631de924288fc7f77a546"
+  },
+  {
+   "path": "app/index-0SC3vHEp.js",
+   "bytes": 1528084,
+   "sha256": "a3dde4a31733011c6a12dc20248ec6e8ec09857b587e3310d4ca35f1141d4270"
   },
   {
    "path": "app/index-BsfepsWs.css",
@@ -22,19 +27,14 @@
    "sha256": "4f469b7c60f2c956ec900d0b582b386e44d3e996577cea171a738471519b6307"
   },
   {
-   "path": "app/index-CUqduJ_O.js",
-   "bytes": 1528084,
-   "sha256": "3f4d189449ea8fb30a45c111c1170efa3b443067dab2eefb1d273e968d80e08b"
-  },
-  {
-   "path": "app/progress-K3A_jtdw.js",
+   "path": "app/progress-N1la72Pp.js",
    "bytes": 179370,
-   "sha256": "8ea4776489c5f84f7fa557bd935b1fea075d097f70f919c866bcc240ef599165"
+   "sha256": "b8829097aab506ad875ab1a4e7af90e8a8f3f685b4d6411eea36ab39e4d5079c"
   },
   {
-   "path": "app/rooms-CDx-5tfZ.js",
+   "path": "app/rooms-CC3XI1do.js",
    "bytes": 10712,
-   "sha256": "c20e8b9d873a2044365e41e12fc2ee8dd3f292c9184d50a7dc69b86dc945b7cb"
+   "sha256": "7d34dcdb0cca5cc7465b7e149d86b8bee613c82bc1cb0ecdca37c5c909cdc0e7"
   },
   {
    "path": "app/strings-BA-VwnAk.css",
@@ -42,9 +42,9 @@
    "sha256": "2eca2408a8bad4ac1af3470577a05f989e491074aaba2ff65cbd58041a86029e"
   },
   {
-   "path": "app/strings-DKAQLt0j.js",
-   "bytes": 342185,
-   "sha256": "fb901223c6699b266467262bd0741bb374fc6d34d5e96b2c62b2e40719fb2265"
+   "path": "app/strings-Ch5G4kHn.js",
+   "bytes": 345648,
+   "sha256": "6a963d7121ea03bf4fd0329cb38d29bc57eb3aa0b8d64643c6003507804239f2"
   },
   {
    "path": "assets/ampy.lod1.jwm",
@@ -4499,7 +4499,7 @@
   {
    "path": "controller.html",
    "bytes": 861,
-   "sha256": "37b8ff392f1597dcf3d7890a6d3bb12d31f701d93572875efac88daa2484f11b"
+   "sha256": "1e6faf994ba6690530905698012d52361c9f172bb54eda35fc146c3adb2f2dd4"
   },
   {
    "path": "fonts/LICENSES.txt",
@@ -5059,7 +5059,7 @@
   {
    "path": "index.html",
    "bytes": 946,
-   "sha256": "0c3dce77692887e416741a52ff09d5e72416465be3aa6e66b5734c7e82a3d745"
+   "sha256": "1c54a0e36e07b9190eeb39ada150baaa6ae37be2508fc17a7e6b753604519718"
   }
  ]
 }
