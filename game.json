@@ -1,8 +1,8 @@
 {
  "id": "jiwjiw-war",
  "title": "JIWJIW WAR",
- "version": "0.30.0",
- "build": "0.30.0-562337dc",
+ "version": "0.30.1",
+ "build": "0.30.1-42a1073a",
  "description": {
   "th": "เกมวิ่งยิงสุดป่วนของแก๊งจิ๋วจิ๋ว 57 ด่าน เล่นคนเดียวหรือช่วยกันสูงสุด 4 คน",
   "en": "A silly run-and-gun with the JIWJIW gang: 57 missions, solo or up to 4 friends"
@@ -33,5 +33,5 @@
   "rooms": "WebSocket at ./ws, or set window.JIWJIW_SERVER"
  },
  "violence": "cartoon, no blood",
- "bytes": 217768929
+ "bytes": 217837378
 }
